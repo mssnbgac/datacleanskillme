@@ -1,0 +1,11 @@
+titanic_week2.ipynb: code=8 outputs=13 images=2 errors=0 exec_counts=[1, 2, 3, 4, 5, 6, 7, 8] err_names=[]
+titanic_week3.ipynb: code=8 outputs=14 images=5 errors=0 exec_counts=[1, 2, 3, 4, 5, 6, 7, 8] err_names=[]
+data/titanic_clean.csv: present(39430B)
+models/best_model.joblib: present(2475B)
+metrics_week3.json: present(680B)
+charts/confusion_matrix_logreg.png: present(27567B)
+charts/confusion_matrix_rf.png: present(27125B)
+charts/feature_importance_rf.png: present(58236B)
+charts/fare_boxplots_before_after.png: present(25798B)
+charts/age_group_survival.png: present(16518B)
+metrics content: {"features": ["pclass", "age", "sibsp", "parch", "fare", "has_cabin", "family_size", "is_alone", "age_group_code", "sex_male", "embarked_q", "embarked_s", "age_group_teen", "age_group_adult", "age_group_senior"], "test_rows": 179, "metrics": {"logistic_regression": {"accuracy": 0.8268156424581006, "precision": 0.8064516129032258, "recall": 0.7246376811594203}, "random_forest": {"accuracy": 0.7988826815642458, "precision": 0.7391304347826086, "recall": 0.7391304347826086}}, "best_model": "logistic_regression"}

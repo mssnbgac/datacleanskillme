@@ -1,0 +1,33 @@
+{
+  "features": [
+    "pclass",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "has_cabin",
+    "family_size",
+    "is_alone",
+    "age_group_code",
+    "sex_male",
+    "embarked_q",
+    "embarked_s",
+    "age_group_teen",
+    "age_group_adult",
+    "age_group_senior"
+  ],
+  "test_rows": 179,
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.8268156424581006,
+      "precision": 0.8064516129032258,
+      "recall": 0.7246376811594203
+    },
+    "random_forest": {
+      "accuracy": 0.7988826815642458,
+      "precision": 0.7391304347826086,
+      "recall": 0.7391304347826086
+    }
+  },
+  "best_model": "logistic_regression"
+}
